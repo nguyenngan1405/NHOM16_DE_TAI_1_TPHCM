@@ -1,0 +1,8 @@
+﻿Bước,Kiểm tra,Giá trị,Tiêu chí,Kết quả
+1,E(y−f̂)² = E(f−f̂)² + 2E[(f−f̂)ε] + E[ε²] (đẳng thức đại số trên mẫu),2.7755575615628914e-17,sai lệch ≤ 1e-09,ĐẠT
+2a,số hạng chéo E[(f−f̂)ε] ≈ 0 (độc lập); sai số chuẩn = 0.0005,-0.0007454351720807012,|giá trị| < 4·sai số chuẩn,ĐẠT
+2b,E[ε²] ≈ σ²,0.006039911102301442,sai lệch tương đối ≤ 0.05,ĐẠT
+3,E(f−f̂)² = (f−m)² + 2(f−m)E(m−f̂) + E(f̂−m)²,0.0,sai lệch ≤ 1e-09,ĐẠT
+3b,E(m − f̂) = 0,7.386683857172708e-17,sai lệch ≤ 1e-09,ĐẠT
+3c,E(f−f̂)² = Bias² + Var,6.938893903907228e-18,sai lệch ≤ 1e-09,ĐẠT
+4,E(y−f̂)² ≈ σ² + Bias² + Var (0.1078 so với 0.1099),-0.002034462343368487,|chênh| < 4·sai số chuẩn,ĐẠT

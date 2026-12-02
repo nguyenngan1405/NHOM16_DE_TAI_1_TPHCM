@@ -1,0 +1,17 @@
+﻿Bước,Kiểm tra,Giá trị,Tiêu chí,Kết quả
+"0 [f₁ (chỉ lồi, bậc hai)]",‖∇f(x*)‖ ≈ 0 (x* là cực tiểu),5.6437124557169664e-15,< 1e-8,ĐẠT
+"1a [f₁ (chỉ lồi, bậc hai)]",f(y) ≤ f(x) + ∇f(x)ᵀ(y−x) + (L/2)‖y−x‖² (2000 cặp),899.8892170890308,vế phải − vế trái ≥ 0,ĐẠT
+"1b [f₁ (chỉ lồi, bậc hai)]",f(x_{k+1}) ≤ f(x_k) − ‖g_k‖²/(2L) với mọi k,5.630078046824684e-15,nhỏ nhất ≥ 0,ĐẠT
+"2 [f₁ (chỉ lồi, bậc hai)]",f(x_k) − f* ≤ g_kᵀe_k (lồi),1.3016657487701215e-13,g_kᵀe_k − (f(x_k)−f*) ≥ 0,ĐẠT
+"3 [f₁ (chỉ lồi, bậc hai)]",f(x_{k+1}) − f* ≤ g_kᵀe_k − ‖g_k‖²/(2L),1.4730032660279282e-13,nhỏ nhất ≥ 0,ĐẠT
+"4 [f₁ (chỉ lồi, bậc hai)]",g_kᵀe_k − ‖g_k‖²/(2L) = (L/2)(‖e_k‖² − ‖e_{k+1}‖²),3.410605131648481e-13,< 1e-8,ĐẠT
+"5 [f₁ (chỉ lồi, bậc hai)]",f(x_{k+1}) − f* ≤ (L/2)(‖e_k‖² − ‖e_{k+1}‖²),7.719425922234585e-14,nhỏ nhất ≥ 0,ĐẠT
+"6 [f₁ (chỉ lồi, bậc hai)]",f(x_k) − f* ≤ L‖x₀−x*‖²/(2k) với mọi k = 1..300,4.413687978664982,vế phải − vế trái ≥ 0,ĐẠT
+"0 [f₂ (logistic, không bậc hai)]",‖∇f(x*)‖ ≈ 0 (x* là cực tiểu),2.3273757686693185e-17,< 1e-8,ĐẠT
+"1a [f₂ (logistic, không bậc hai)]",f(y) ≤ f(x) + ∇f(x)ᵀ(y−x) + (L/2)‖y−x‖² (2000 cặp),0.6015694559579667,vế phải − vế trái ≥ 0,ĐẠT
+"1b [f₂ (logistic, không bậc hai)]",f(x_{k+1}) ≤ f(x_k) − ‖g_k‖²/(2L) với mọi k,-2.220446049250313e-16,nhỏ nhất ≥ 0,ĐẠT
+"2 [f₂ (logistic, không bậc hai)]",f(x_k) − f* ≤ g_kᵀe_k (lồi),-1.1102230246251564e-16,g_kᵀe_k − (f(x_k)−f*) ≥ 0,ĐẠT
+"3 [f₂ (logistic, không bậc hai)]",f(x_{k+1}) − f* ≤ g_kᵀe_k − ‖g_k‖²/(2L),-1.1102230246251556e-16,nhỏ nhất ≥ 0,ĐẠT
+"4 [f₂ (logistic, không bậc hai)]",g_kᵀe_k − ‖g_k‖²/(2L) = (L/2)(‖e_k‖² − ‖e_{k+1}‖²),8.881784197001252e-16,< 1e-8,ĐẠT
+"5 [f₂ (logistic, không bậc hai)]",f(x_{k+1}) − f* ≤ (L/2)(‖e_k‖² − ‖e_{k+1}‖²),-1.1102230246251556e-16,nhỏ nhất ≥ 0,ĐẠT
+"6 [f₂ (logistic, không bậc hai)]",f(x_k) − f* ≤ L‖x₀−x*‖²/(2k) với mọi k = 1..300,0.01782785647842979,vế phải − vế trái ≥ 0,ĐẠT

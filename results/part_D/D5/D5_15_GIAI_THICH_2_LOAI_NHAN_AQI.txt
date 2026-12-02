@@ -1,0 +1,3 @@
+aqi_level_accuracy: accuracy trên nhãn PM2.5 ngày (trung bình các giờ hợp lệ). Những ngày thiếu giờ chỉ là ước lượng phân mức, không phải AQI ngày chính thức.
+aqi_accuracy_on_full24_measured_only: accuracy chỉ trên tập kiểm tra có đủ 24 giờ thực.
+Bài toán sử dụng PM2.5, chỉ tính AQI thành phần PM2.5, KHÔNG phải VN_AQI tổng hợp 6 chất.

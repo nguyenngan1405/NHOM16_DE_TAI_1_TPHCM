@@ -1,0 +1,8 @@
+﻿Bước,Kiểm tra,Giá trị,Tiêu chí,Kết quả
+1a,XᵀX = V D² Vᵀ,1.0658141036401503e-13,sai lệch ≤ 1e-09,ĐẠT
+1b,(XᵀX+λI)⁻¹ = V(D²+λI)⁻¹Vᵀ,3.642919299551295e-17,sai lệch ≤ 1e-09,ĐẠT
+2,H_λ = X(XᵀX+λI)⁻¹Xᵀ = U diag(d_j²/(d_j²+λ)) Uᵀ,2.498001805406602e-16,sai lệch ≤ 1e-09,ĐẠT
+3,tr(U M Uᵀ) = tr(M) với UᵀU = I,8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+4,df(λ) = tr(H_λ) = Σ d_j²/(d_j²+λ),8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+5,"Monte Carlo: (1/σ²) Σ Cov(ŷ_i, y_i) ≈ tr(H_λ)",0.001815078394468155,sai lệch tương đối ≤ 0.02,ĐẠT
+6,kiểm tra biên: df(0) = p và df giảm khi λ tăng,6.0,"df(0)=p, df(1)<p, df(10)<df(1)",ĐẠT

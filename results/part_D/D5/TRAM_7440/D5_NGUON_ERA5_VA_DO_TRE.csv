@@ -1,0 +1,2 @@
+﻿station_id,nguon,so_dong_khi_tuong,so_cap_doi_chieu,so_sai_khac,nguong_ngay_tre,ngay_tre_su_dung,trang_thai,chi_tiet
+7440,copernicus_era5,70152,20405,0,5,7,PASS,"Model=ERA5 trong 70152 dong, 20405 phep doi chieu 7 feature, 0 sai khac; lag=7 >= do tre ERA5 cong bo ~5 ngay (du dia 2 ngay). PASS trong pham vi kiem toan chinh sach thoi gian, KHONG xac nhan duoc as-of revision/timestamp cua tung ban ghi lich su."

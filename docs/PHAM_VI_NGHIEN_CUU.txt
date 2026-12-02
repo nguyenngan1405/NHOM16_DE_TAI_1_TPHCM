@@ -1,0 +1,6 @@
+Địa bàn nghiên cứu: Thành phố Hồ Chí Minh, Việt Nam.
+Trạm 7440: có lịch sử dữ liệu thực từ tháng 11/2016; bằng chứng độ phủ 36 tháng ở D1_12 và D1_21.
+Trạm CMT8 (3276359): thời điểm quan trắc theo giờ cuối cùng 2026-11-30 23:00:00+07:00; ngày có nhãn VN_AQI cuối 2026-11-30 00:00:00; ngày gốc dự báo cuối 2026-11-30 00:00:00 (ngày t trong bảng D4_07; ngày t+1 là ngày được dự báo); dữ liệu bổ sung (chưa đủ 3 năm).
+Nhãn PM2.5 ngày: trung bình các giá trị giờ hợp lệ; QĐ 1459 không quy định số giờ tối thiểu; ngày thiếu giờ được đánh dấu, ngày đủ 24 giờ được giữ làm tham chiếu riêng.
+Quy ước giờ kết thúc VN_AQI: 01:00 ngày D đến 00:00 ngày D+1, múi giờ Asia/Ho_Chi_Minh.
+Chưa xác minh độc lập được phiên bản as-of và thời điểm phát hành từng bản ghi lịch sử OpenAQ/ERA5.

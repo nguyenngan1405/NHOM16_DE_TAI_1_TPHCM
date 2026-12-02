@@ -1,0 +1,6 @@
+Phương pháp,Sai lệch
+Batch GD 1/L,5.422329252269265e-13
+Mini-batch SGD thuần (max 5 seed),7.767420815429915e-07
+Mini-batch SGD thuần (mean 5 seed),6.918587956650235e-07
+Mini-batch SGD thuần (SD 5 seed),1.0199771756742134e-07
+SGD + GD hiệu chỉnh (hai giai đoạn),7.114309141798003e-13

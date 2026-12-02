@@ -1,0 +1,17 @@
+﻿Bước,Kiểm tra,Giá trị,Tiêu chí,Kết quả
+1,λ_min(XᵀX) > 0 (XᵀX khả nghịch),33.3796938708776,λ_min > 1e-8,ĐẠT
+2a,A·X = I,6.661338147750939e-16,sai lệch ≤ 1e-09,ĐẠT
+2b,E[β̂] = A·Xβ = β,8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+2c,A(σ²I)Aᵀ = σ²(XᵀX)⁻¹,1.0408340855860843e-17,sai lệch ≤ 1e-09,ĐẠT
+2d,Monte Carlo: trung bình β̂ ≈ β (40000 lần),0.0005579744543561012,sai lệch tương đối ≤ 0.02,ĐẠT
+2e,Monte Carlo: Cov mẫu β̂ ≈ σ²(XᵀX)⁻¹,0.009348290063024501,sai lệch tương đối ≤ 0.03,ĐẠT
+3a,C = A + D thỏa C·X = I (không chệch),1.0658141036401503e-14,sai lệch ≤ 1e-09,ĐẠT
+3b,phản ví dụ: C = A + W (W tùy ý) KHÔNG thỏa CX = I nên bị chệch,14.002584591672075,‖CX − I‖ > 1e-3,ĐẠT
+4a,D·X = C·X − A·X = 0,7.993605777301127e-15,sai lệch ≤ 1e-09,ĐẠT
+4b,A·Dᵀ = (XᵀX)⁻¹(DX)ᵀ = 0,1.3466567617987349e-16,sai lệch ≤ 1e-09,ĐẠT
+5a,σ²CCᵀ = σ²AAᵀ + σ²DDᵀ,1.4210854715202004e-14,sai lệch ≤ 1e-09,ĐẠT
+5b,Monte Carlo: Cov mẫu β̃ ≈ σ²CCᵀ,0.010589597716898286,sai lệch tương đối ≤ 0.03,ĐẠT
+6a,trị riêng nhỏ nhất của Cov(β̃) − Cov(β̂),23.135230746032814,≥ 0 (nửa xác định dương),ĐẠT
+6b,Var(uᵀβ̃) − Var(uᵀβ̂) với 2000 vectơ u ngẫu nhiên,5.926610541658741,nhỏ nhất ≥ 0,ĐẠT
+6c,tổng phương sai: tr Cov(β̃) − tr Cov(β̂),176.21556998153088,≥ 0,ĐẠT
+6d,dấu bằng khi D = 0: C = A cho hiệu bằng 0,1.0408340855860843e-17,sai lệch ≤ 1e-09,ĐẠT

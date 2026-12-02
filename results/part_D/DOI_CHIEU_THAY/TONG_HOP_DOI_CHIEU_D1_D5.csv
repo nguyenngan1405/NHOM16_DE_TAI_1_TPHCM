@@ -1,0 +1,9 @@
+﻿Phần,Yêu cầu của thầy,Trạng thái,Chi tiết
+D1,PM2.5 giờ qua OpenAQ,CÓ BẰNG CHỨNG,70511 bản ghi đã tải
+D1,Khí tượng lịch sử Open-Meteo,CÓ BẰNG CHỨNG,87864 bản ghi đã tải
+D1,Ít nhất 36 tháng lịch liên tiếp,CÓ BẰNG CHỨNG,Đọc D1_12_XAC_NHAN_36_THANG_TUNG_TRAM.csv: có số đo mỗi tháng chưa chứng minh đủ ngày; xem độ phủ
+D1,"Nguồn, ngày truy xuất, phiên bản dữ liệu",CÓ BẰNG CHỨNG,"Cần dẫn nguồn API, dấu thời gian truy xuất và hash snapshot ở file provenance"
+D2,"UTC+7, bất thường, điền thiếu chỉ từ quá khứ, ngày, VN_AQI",CÓ BẰNG CHỨNG,Kiểm tra CSV D2 và công thức AQI theo văn bản kỹ thuật hiện hành
+D3,"Trễ, trượt, vector gió, lịch Tết, Fourier, đốt rơm rạ",CÓ BẰNG CHỨNG,Giai đoạn đốt rơm rạ lấy từ điểm cháy vệ tinh FIRMS trên đất lúa; không dùng lịch giả định
+D4,"OLS/Ridge/Lasso/ElasticNet, persistence, climatology, rolling origin",CÓ BẰNG CHỨNG,"Cần xem CSV dự báo, nguồn hàm từ Phần A và các fold thời gian"
+D5,"MAE, RMSE, skill, phân mức VN_AQI, sai số mùa, leakage",CÓ BẰNG CHỨNG,Cần xem bảng lỗi kiểm toán và các chỉ số

@@ -1,0 +1,21 @@
+﻿station_id,station_name,provider,giờ_hợp_lệ,đầu,cuối,số_tháng_đạt,chuỗi_tháng_liên_tục_dài_nhất,đủ_36_tháng,quyết_định
+7440,US Diplomatic Post: Ho Chi Minh City,Ho Chi Minh City,48589,2016-11-10 00:00,2023-11-02 19:00,85,85,True,DÙNG – đủ 36 tháng liên tục
+3276359,CMT8,AirGradient,16472,2024-11-19 18:00,2026-12-01 23:00,26,26,False,"DÙNG NGOẠI LỆ – trạm hiện tại, chưa đủ 3 năm (ghi rõ trong báo cáo)"
+2446,US Diplomatic Post: Ho Chi Minh City,Ho Chi Minh City,5715,2016-02-29 08:00,2016-11-09 22:00,10,10,False,LOẠI – chưa đủ 36 tháng liên tục
+6068138,Care Centre,AirGradient,1376,2025-10-09 08:00,2025-12-08 08:00,3,3,False,LOẠI – chưa đủ 36 tháng liên tục
+6552005,Linh Trung (Vietnam),AirGradient,533,2026-11-10 11:00,2026-12-02 15:00,2,2,False,LOẠI – chưa đủ 36 tháng liên tục
+6273386,VNUHCMUS CAMPUS 1,AirGradient,335,2026-03-16 10:00,2026-03-30 11:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6497944,Ngoai phong,HabitatMap,20,2026-08-20 16:00,2026-08-22 09:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6473874,Ngoai phong,HabitatMap,15,2026-08-04 17:00,2026-08-05 22:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6477970,Ngoai nha,HabitatMap,12,2026-08-07 14:00,2026-08-08 13:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6531525,E5nn,HabitatMap,8,2026-09-09 19:00,2026-09-10 17:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6475641,Lầu 2 VP ngoài nhà,HabitatMap,5,2026-08-05 23:00,2026-08-06 22:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6529522,2E5 nn,HabitatMap,4,2026-09-08 14:00,2026-09-08 17:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+4743591,"Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM, Cơ sở Linh Trung.",AirGradient,3,2025-06-15 12:00,2025-06-15 14:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+268816,outdoor,HabitatMap,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268821,outdoor2,HabitatMap,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268929,od3,HabitatMap,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268935,od5,HabitatMap,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268937,od6,HabitatMap,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+6477971,Ngoai nha,HabitatMap,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+6529523,Phong nuoc nn,HabitatMap,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ

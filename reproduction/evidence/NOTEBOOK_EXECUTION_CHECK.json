@@ -1,0 +1,30 @@
+[
+  {
+    "notebook": "Phan_A_EXECUTED.ipynb",
+    "code_cells": 33,
+    "executed": 33,
+    "errors": 0,
+    "sha256": "9a9d8146df7c8450fe725a1028539fcc2977e62c4d88a4b32d87d504f7a0269b"
+  },
+  {
+    "notebook": "Phan_B_EXECUTED.ipynb",
+    "code_cells": 13,
+    "executed": 13,
+    "errors": 0,
+    "sha256": "a5c9aa5f42a16ef3f0a9c03dfad53690e4b4f7b1f72ce7be3f4a9eeaba742e3f"
+  },
+  {
+    "notebook": "Phan_C_EXECUTED.ipynb",
+    "code_cells": 37,
+    "executed": 37,
+    "errors": 0,
+    "sha256": "78322b3cd498ce5007b431ded2e7c439bc03595a674cf245034056a19fbd05c4"
+  },
+  {
+    "notebook": "Phan_D_EXECUTED.ipynb",
+    "code_cells": 51,
+    "executed": 51,
+    "errors": 0,
+    "sha256": "d7ba8849dd25aa88153fad091866fa82c9369b8653ef68f5fd7d3e4ce5d07e92"
+  }
+]

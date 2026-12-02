@@ -1,0 +1,6 @@
+V5: kiểm tra tĩnh và mô phỏng, không chạy lại mô hình.
+136 ô code A–D: parse PASS (IPython transform).
+verify_repository.py: PASS (12 đường dẫn bắt buộc).
+test_openaq_limits.py: PASS (minute, hour, 429 retry, exhausted 429, redirect).
+104 tệp D giữ nguyên byte từ nguồn 104358Z.
+D4_01 và D5_07: khớp V4 khi đọc CSV.

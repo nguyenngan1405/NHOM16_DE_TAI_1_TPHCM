@@ -1,0 +1,10 @@
+﻿Mã trạm,Ngày t,Đặc trưng,Giá trị thay thế,Cách xử lý,Ngày nguồn
+3276359,2026-12-01,fire_all_100km_log1p,1.3862943611198906,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,fire_rice_100km_log1p,0.6931471805599453,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,fire_rice_50km_log1p,0.0,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,frp_rice_100km_log1p,0.6678293725756554,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,fire_rice_100km_sum3_log1p,1.3862943611198906,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,fire_rice_100km_sum7_log1p,2.4849066497880004,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,straw_burn_flag_data,1.0,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,straw_burn_period,0.0,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01
+3276359,2026-12-01,straw_burn_days_in_period_log1p,0.0,Trung vị đặc trưng từ mẫu huấn luyện quá khứ,đến 2026-12-01

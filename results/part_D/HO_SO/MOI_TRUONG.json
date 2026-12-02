@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "OpenAQ_API": "v3",
+  "OpenMeteo_model": "copernicus_era5",
+  "study_area": "Ho Chi Minh City",
+  "colab_execution": "USER_REQUIRED"
+}

@@ -1,0 +1,3 @@
+﻿station_id – Mã trạm,sensor_id – Mã cảm biến,total_hours_span – tổng giờ span,observed_valid_hours – observed valid giờ,negative_count – negative số lượng,extreme_gt_1000_count – extreme gt 1000 số lượng,stuck_sensor_count – stuck sensor số lượng,sentinel_saturation_count – sentinel saturation số lượng,sentinel_values – sentinel values,flagged_total_hours – flagged tổng giờ,imputed_short_gap_hours – imputed short gap giờ
+7440,21631,70128,45288,0,0,3174,3103,985.0,3301,2991
+3276359,11357424,17814,16472,0,0,0,0,,0,119

@@ -1,0 +1,3 @@
+Command: python scripts/test_openaq_limits.py
+Method: mocked clock and HTTP responses, no live API calls.
+PASS: minute, hour, 429 retry, exhausted 429, redirect

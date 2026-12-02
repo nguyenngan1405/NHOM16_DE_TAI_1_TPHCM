@@ -1,0 +1,19 @@
+﻿station_id – Mã trạm,station_name – Tên trạm,sensor_id – Mã cảm biến,latitude – Vĩ độ,longitude – Kinh độ,parameter – Chỉ tiêu đo,units – Đơn vị,provider – Nguồn cung cấp,datetime_first_utc – Bắt đầu ghi nhận (UTC),datetime_last_utc – Kết thúc ghi nhận (UTC),giờ_hợp_lệ,đầu,cuối,số_tháng_đạt,chuỗi_tháng_liên_tục_dài_nhất,đủ_36_tháng,quyết_định
+2446,US Diplomatic Post: Ho Chi Minh City,4681,10.783041,106.700722,pm25,µg/m³,Ho Chi Minh City,2016-02-29T01:00:00Z,2016-11-09T16:00:00Z,5715,2016-02-29 08:00,2016-11-09 22:00,10,10,False,LOẠI – chưa đủ 36 tháng liên tục
+268816,outdoor,1552804,10.694526659,106.721235998,pm25,µg/m³,HabitatMap,,,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268821,outdoor2,1552809,10.694870278,106.721544452,pm25,µg/m³,HabitatMap,,,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268929,od3,1553310,10.694685455,106.721574962,pm25,µg/m³,HabitatMap,,,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268935,od5,1553316,10.715946249,106.729752682,pm25,µg/m³,HabitatMap,,,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+268937,od6,1553318,10.694870278,106.721540764,pm25,µg/m³,HabitatMap,,,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+4743591,"Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM, Cơ sở Linh Trung.",13332026,10.876939,106.797617,pm25,µg/m³,AirGradient,2025-06-15T05:00:00Z,2025-06-15T08:00:00Z,3,2025-06-15 12:00,2025-06-15 14:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6068138,Care Centre,14325346,10.774491,106.661026,pm25,µg/m³,AirGradient,2025-10-09T01:00:00Z,2025-12-08T02:00:00Z,1376,2025-10-09 08:00,2025-12-08 08:00,3,3,False,LOẠI – chưa đủ 36 tháng liên tục
+6273386,VNUHCMUS CAMPUS 1,15694534,10.761968,106.682582,pm25,µg/m³,AirGradient,2026-03-16T03:00:00Z,2026-03-30T05:00:00Z,335,2026-03-16 10:00,2026-03-30 11:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6473874,Ngoai phong,17137235,10.844841172,106.794992387,pm25,µg/m³,HabitatMap,2026-08-04T10:29:06Z,2026-08-05T16:48:10Z,15,2026-08-04 17:00,2026-08-05 22:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6475641,Lầu 2 VP ngoài nhà,17150189,10.8437064,106.7952085,pm25,µg/m³,HabitatMap,2026-08-05T16:49:46Z,2026-08-06T16:59:36Z,5,2026-08-05 23:00,2026-08-06 22:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6477970,Ngoai nha,17167220,10.8437064,106.7952085,pm25,µg/m³,HabitatMap,2026-08-07T07:54:40Z,2026-08-19T07:40:33Z,12,2026-08-07 14:00,2026-08-08 13:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6477971,Ngoai nha,17167219,10.8437064,106.7952085,pm25,µg/m³,HabitatMap,2026-08-07T07:52:19Z,2026-08-07T07:52:19Z,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+6497944,Ngoai phong,17313797,10.851956346,106.772126891,pm25,µg/m³,HabitatMap,2026-08-20T09:55:29Z,2026-08-22T03:34:14Z,20,2026-08-20 16:00,2026-08-22 09:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6529522,2E5 nn,17545843,10.847022698,106.794313453,pm25,µg/m³,HabitatMap,2026-09-08T07:58:43Z,2026-09-08T12:55:35Z,4,2026-09-08 14:00,2026-09-08 17:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6529523,Phong nuoc nn,17545842,10.846920949,106.794846542,pm25,µg/m³,HabitatMap,2026-09-08T07:50:17Z,2026-09-08T07:50:17Z,0,,,0,0,False,LOẠI – không có số đo PM2.5 hợp lệ
+6531525,E5nn,17560414,10.846996684,106.794217564,pm25,µg/m³,HabitatMap,2026-09-09T12:43:54Z,2026-09-10T11:26:37Z,8,2026-09-09 19:00,2026-09-10 17:00,1,1,False,LOẠI – chưa đủ 36 tháng liên tục
+6552005,Linh Trung (Vietnam),17769429,10.87691,106.79757,pm25,µg/m³,AirGradient,2026-11-10T04:00:00Z,2026-12-02T10:00:00Z,533,2026-11-10 11:00,2026-12-02 15:00,2,2,False,LOẠI – chưa đủ 36 tháng liên tục

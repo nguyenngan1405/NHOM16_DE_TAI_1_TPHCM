@@ -1,0 +1,36 @@
+[
+  {
+    "url": "https://api.openaq.org/robots.txt",
+    "checked_at_utc": "2026-12-01T16:45:00.550824+00:00",
+    "http_status": 404,
+    "final_url": "https://api.openaq.org/robots.txt",
+    "error": "HTTPError"
+  },
+  {
+    "url": "https://archive-api.open-meteo.com/robots.txt",
+    "checked_at_utc": "2026-12-01T16:45:07.520604+00:00",
+    "http_status": 200,
+    "final_url": "https://archive-api.open-meteo.com/robots.txt",
+    "content_type": "text/plain; charset=utf-8",
+    "body": "User-agent: *\nDisallow: /",
+    "truncated": false
+  },
+  {
+    "url": "https://api.open-meteo.com/robots.txt",
+    "checked_at_utc": "2026-12-01T16:45:13.322839+00:00",
+    "http_status": 200,
+    "final_url": "https://api.open-meteo.com/robots.txt",
+    "content_type": "text/plain; charset=utf-8",
+    "body": "User-agent: *\nDisallow: /",
+    "truncated": false
+  },
+  {
+    "url": "https://firms.modaps.eosdis.nasa.gov/robots.txt",
+    "checked_at_utc": "2026-12-01T16:45:18.590948+00:00",
+    "http_status": 200,
+    "final_url": "https://firms.modaps.eosdis.nasa.gov/robots.txt",
+    "content_type": "text/plain",
+    "body": "# robots.txt for FIRMS applications\n# Generated for search engine crawling guidance\n\nUser-agent: *\nAllow: /\nAllow: /usfs/\nAllow: /alerts/\nAllow: /usfs/alerts/\nAllow: /download/\nAllow: /usfs/download/\nAllow: /active_fire/\nAllow: /usfs/active_fire/\nAllow: /country/\nAllow: /map/\nAllow: /usfs/map\nAllow: /web-services/\nAllow: /usfs/web-services/\nAllow: /api/\nAllow: /usfs/api/\nAllow: /academy/\nAllow: /usfs/academy/\nAllow: /tutorials/\nAllow: /usfs/tutorials/\nAllow: /resources/\nAllow: /usfs/resources/\nAllow: /mailing_list/\nAllow: /usfs/mailing_list/\n\n# Disallow common non-content paths\nDisallow: /admin/\nDisallow: /*.json$\nDisallow: /private/\nDisallow: /temp/\nDisallow: /cache/\nDisallow: /flood/*\nDisallow: /dev/\nDisallow: /_test/*\nDisallow: /dist/\nDisallow: /dist/*\n\n# Prevent crawling of compiled assets (handled by cache-busting)\n\nDisallow: /*?*sort=\nDisallow: /*?*filter=\nDisallow: /*?*page=*\n\n# Allow crawling of content and map views\nAllow: /firms-index\nAllow: /firms-content\nAllow: /usfs-index\nAllow: /usfs-content\n\n\n# Crawl delay (optional, adjust as needed)\nCrawl-delay: 1\n\n# Sitemap location (if applicable)\n# Sitemap: https://firms.modaps.eosdis.nasa.gov/sitemap.xml\n",
+    "truncated": false
+  }
+]

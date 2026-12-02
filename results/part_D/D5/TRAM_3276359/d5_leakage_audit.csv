@@ -1,0 +1,11 @@
+Loại rò rỉ,Trạng thái,Bằng chứng thực nghiệm
+1. Target leakage,PASS,Đã kiểm tra 37 đầu vào D4; cột bị cấm=[]; cột không tồn tại=[].
+2. Future leakage (lag),PASS,Số mẫu sai khác lag1(t) so với PM2.5 quá khứ tối đa 3 ngày = 0.
+3. Train/Test leakage,PASS,max(train_val_date)+1d = 2026-08-19 <= min(test_date) = 2026-08-20.
+4. Scaler leakage,PASS,"Tái tính mean/std từ TRAIN, so khớp scaler cuối=True; perturb TEST bất biến=True; fold thời gian hợp lệ=6/6."
+5. Imputer leakage,PASS,Đổi giá trị PM2.5 sau 2024-11-29 21:00:00+00:00; so sánh 251 giờ trước/sát mốc ở cả quan trắc và ffill: giống hệt=True.
+5b. Bộ lọc cảm biến nhân quả,PASS,Kéo dài giá trị cuối trước 2024-11-29 21:00:00+00:00 sang toàn bộ tương lai: cờ nhân quả trước mốc giống hệt=True; chuỗi hồi cứu (chỉ dùng cho nhãn) đổi 1 giờ.
+8. Hyperparameter leakage,PASS,"Độc lập chọn lại argmin CV={'Ridge': np.True_, 'Lasso': np.True_, 'ElasticNet': np.True_}; test nằm sau trainval=True; 6 fold đúng thời gian=True. Điểm CV chỉ dựa trên trainval trong mã D4."
+6. Rolling leakage,PASS,"Số mẫu sai khác rolling_mean_3 theo quy tắc nhân quả, chỉ lấy quá khứ = 0."
+7. Cross-station leakage,PASS,Số trạm có lag1 khác NaN tại ngày đầu tiên = 0.
+9. ERA5 source + t-7 weather causality (documented-lag),PASS,"Model=ERA5 trong 17712 dong, 5152 phep doi chieu 7 feature, 0 sai khac; lag=7 >= do tre ERA5 cong bo ~5 ngay (du dia 2 ngay). PASS trong pham vi kiem toan chinh sach thoi gian, KHONG xac nhan duoc as-of revision/timestamp cua tung ban ghi lich su."

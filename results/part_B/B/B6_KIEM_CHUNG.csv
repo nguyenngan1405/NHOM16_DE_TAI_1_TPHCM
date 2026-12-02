@@ -1,0 +1,28 @@
+﻿Bước,Kiểm tra,Giá trị,Tiêu chí,Kết quả
+0 [OLS (Λ = 0)],"A = XᵀX + Λ khả nghịch, 1 − h_ii ≠ 0 với mọi i",0.6180070930824116,min|1−h_ii| > 1e-8,ĐẠT
+0b [OLS (Λ = 0)],"h_ii là phần tử đường chéo của H = XA⁻¹Xᵀ, ŷ = Hy",1.1102230246251565e-16,sai lệch ≤ 1e-09,ĐẠT
+1 [OLS (Λ = 0)],"A_{-i} = A − x_i x_iᵀ, b_{-i} = b − x_i y_i cho cùng ŷ_(-i) như huấn luyện lại n−1 mẫu",8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+2 [OLS (Λ = 0)],A_{-i}⁻¹ = A⁻¹ + A⁻¹ x_i x_iᵀ A⁻¹ / (1 − h_ii),1.3877787807814457e-17,sai lệch ≤ 1e-09,ĐẠT
+2b [OLS (Λ = 0)],kiểm tra (A − uuᵀ)·vế phải = I (chứng minh S–M),2.220446049250313e-16,sai lệch ≤ 1e-09,ĐẠT
+3a [OLS (Λ = 0)],x_iᵀA_{-i}⁻¹x_i = h_ii/(1 − h_ii),2.220446049250313e-16,sai lệch ≤ 1e-09,ĐẠT
+3b [OLS (Λ = 0)],x_iᵀA_{-i}⁻¹b = ŷ_i/(1 − h_ii),8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+4a [OLS (Λ = 0)],ŷ_(-i) = (ŷ_i − h_ii y_i)/(1 − h_ii),8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+4b [OLS (Λ = 0)],y_i − ŷ_(-i) = (y_i − ŷ_i)/(1 − h_ii),4.85722573273506e-16,sai lệch ≤ 1e-09,ĐẠT
+0 [Ridge (Λ = 2I)],"A = XᵀX + Λ khả nghịch, 1 − h_ii ≠ 0 với mọi i",0.6518223560844787,min|1−h_ii| > 1e-8,ĐẠT
+0b [Ridge (Λ = 2I)],"h_ii là phần tử đường chéo của H = XA⁻¹Xᵀ, ŷ = Hy",5.551115123125783e-17,sai lệch ≤ 1e-09,ĐẠT
+1 [Ridge (Λ = 2I)],"A_{-i} = A − x_i x_iᵀ, b_{-i} = b − x_i y_i cho cùng ŷ_(-i) như huấn luyện lại n−1 mẫu",8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+2 [Ridge (Λ = 2I)],A_{-i}⁻¹ = A⁻¹ + A⁻¹ x_i x_iᵀ A⁻¹ / (1 − h_ii),6.938893903907228e-18,sai lệch ≤ 1e-09,ĐẠT
+2b [Ridge (Λ = 2I)],kiểm tra (A − uuᵀ)·vế phải = I (chứng minh S–M),2.220446049250313e-16,sai lệch ≤ 1e-09,ĐẠT
+3a [Ridge (Λ = 2I)],x_iᵀA_{-i}⁻¹x_i = h_ii/(1 − h_ii),1.1102230246251565e-16,sai lệch ≤ 1e-09,ĐẠT
+3b [Ridge (Λ = 2I)],x_iᵀA_{-i}⁻¹b = ŷ_i/(1 − h_ii),4.440892098500626e-16,sai lệch ≤ 1e-09,ĐẠT
+4a [Ridge (Λ = 2I)],ŷ_(-i) = (ŷ_i − h_ii y_i)/(1 − h_ii),4.440892098500626e-16,sai lệch ≤ 1e-09,ĐẠT
+4b [Ridge (Λ = 2I)],y_i − ŷ_(-i) = (y_i − ŷ_i)/(1 − h_ii),4.440892098500626e-16,sai lệch ≤ 1e-09,ĐẠT
+0 [Λ chéo tổng quát],"A = XᵀX + Λ khả nghịch, 1 − h_ii ≠ 0 với mọi i",0.6343698309059872,min|1−h_ii| > 1e-8,ĐẠT
+0b [Λ chéo tổng quát],"h_ii là phần tử đường chéo của H = XA⁻¹Xᵀ, ŷ = Hy",1.1102230246251565e-16,sai lệch ≤ 1e-09,ĐẠT
+1 [Λ chéo tổng quát],"A_{-i} = A − x_i x_iᵀ, b_{-i} = b − x_i y_i cho cùng ŷ_(-i) như huấn luyện lại n−1 mẫu",8.881784197001252e-16,sai lệch ≤ 1e-09,ĐẠT
+2 [Λ chéo tổng quát],A_{-i}⁻¹ = A⁻¹ + A⁻¹ x_i x_iᵀ A⁻¹ / (1 − h_ii),1.3877787807814457e-17,sai lệch ≤ 1e-09,ĐẠT
+2b [Λ chéo tổng quát],kiểm tra (A − uuᵀ)·vế phải = I (chứng minh S–M),2.220446049250313e-16,sai lệch ≤ 1e-09,ĐẠT
+3a [Λ chéo tổng quát],x_iᵀA_{-i}⁻¹x_i = h_ii/(1 − h_ii),1.6653345369377348e-16,sai lệch ≤ 1e-09,ĐẠT
+3b [Λ chéo tổng quát],x_iᵀA_{-i}⁻¹b = ŷ_i/(1 − h_ii),4.440892098500626e-16,sai lệch ≤ 1e-09,ĐẠT
+4a [Λ chéo tổng quát],ŷ_(-i) = (ŷ_i − h_ii y_i)/(1 − h_ii),4.163336342344337e-16,sai lệch ≤ 1e-09,ĐẠT
+4b [Λ chéo tổng quát],y_i − ŷ_(-i) = (y_i − ŷ_i)/(1 − h_ii),4.440892098500626e-16,sai lệch ≤ 1e-09,ĐẠT

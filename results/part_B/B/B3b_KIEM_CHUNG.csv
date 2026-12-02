@@ -1,0 +1,11 @@
+﻿Bước,Kiểm tra,Giá trị,Tiêu chí,Kết quả
+0,a_j = ‖x_j‖² > 0,39.72882026647363,> 0,ĐẠT
+1-2 (b=-2.0),½‖r−x_j b‖² + λ|b| = ½‖r‖² − c b + ½ a b² + λ|b|,2.842170943040401e-14,sai lệch ≤ 1e-09,ĐẠT
+3 (b=-2.0),= a[½b² − (c/a)b + (λ/a)|b|] + ½‖r‖² (cùng điểm cực tiểu sau khi chia a > 0),0.0,sai lệch ≤ 1e-09,ĐẠT
+1-2 (b=0.3),½‖r−x_j b‖² + λ|b| = ½‖r‖² − c b + ½ a b² + λ|b|,2.842170943040401e-14,sai lệch ≤ 1e-09,ĐẠT
+3 (b=0.3),= a[½b² − (c/a)b + (λ/a)|b|] + ½‖r‖² (cùng điểm cực tiểu sau khi chia a > 0),2.842170943040401e-14,sai lệch ≤ 1e-09,ĐẠT
+1-2 (b=1.7),½‖r−x_j b‖² + λ|b| = ½‖r‖² − c b + ½ a b² + λ|b|,0.0,sai lệch ≤ 1e-09,ĐẠT
+3 (b=1.7),= a[½b² − (c/a)b + (λ/a)|b|] + ½‖r‖² (cùng điểm cực tiểu sau khi chia a > 0),0.0,sai lệch ≤ 1e-09,ĐẠT
+4,tối ưu số một chiều = sign(c)(|c|−λ)₊ / a,2.0616841567289157e-13,sai lệch ≤ 1e-05,ĐẠT
+5a,mỗi lần cập nhật một tọa độ đều không làm tăng F,1.0,= 1,ĐẠT
+5b,sau 400 vòng: điều kiện tối ưu KKT của Lasso,1.2212453270876722e-14,sai lệch ≤ 1e-06,ĐẠT

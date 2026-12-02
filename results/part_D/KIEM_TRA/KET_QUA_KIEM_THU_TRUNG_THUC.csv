@@ -1,0 +1,4 @@
+﻿Kiểm tra,Kết quả,Giải thích
+Nhãn quan trắc thật,ĐẠT,Ngày không đủ giờ thực đo phải có nhãn NaN
+D3 nhãn t+1 từ đo thật,ĐẠT,So sánh từng nhãn với PM2.5 quan trắc hợp lệ ở ngày t+1
+Kiểm toán rò rỉ: đủ từng cặp trạm × loại và đều PASS,ĐẠT,thiếu=[]; trùng=[]; khác PASS=[]. PASS chỉ trong phạm vi kiểm toán chính sách thời gian; thời điểm công bố từng bản ghi lịch sử chưa được xác minh.
